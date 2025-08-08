@@ -1,0 +1,65 @@
+# Classe Livro
+class Livro:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}\n")
+
+
+# Classe Revista
+class Revista:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}\n")
+
+
+# Classe Jornal
+class Jornal:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}\n")
+        # Criando objetos de cada classe
+livro = Livro("Dom Casmurro", "Machado de Assis", "Editora Globo")
+revista = Revista("Superinteressante - Edição 400", "Equipe Super", "Abril")
+jornal = Jornal("O Globo - Edição de Domingo", "Redação O Globo", "Infoglobo")
+
+# Exibindo os detalhes
+print("=== Detalhes do Livro ===")
+livro.display_details()
+
+print("=== Detalhes da Revista ===")
+revista.display_details()
+
+print("=== Detalhes do Jornal ===")
+jornal.display_details()
+=== Detalhes do Livro ===
+Título: Dom Casmurro
+Autor(es): Machado de Assis
+Editora: Editora Globo
+
+=== Detalhes da Revista ===
+Título: Superinteressante - Edição 400
+Autor(es): Equipe Super
+Editora: Abril
+
+=== Detalhes do Jornal ===
+Título: O Globo - Edição de Domingo
+Autor(es): Redação O Globo
+Editora: Infoglobo
